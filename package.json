@@ -4,11 +4,11 @@
   "private": true,
   "scripts": {
     "serve": "vue-cli-service serve",
-    "build": "vue-cli-service build",
+    "build": "node init && vue-cli-service build",
     "lint": "vue-cli-service lint"
   },
   "dependencies": {
-    "auth0-js": "^9.11.3",
+    "auth0-js": "^9.13.2",
     "chart.js": "^2.8.0",
     "core-js": "^2.6.5",
     "material-icons": "^0.3.1",
